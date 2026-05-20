@@ -1,0 +1,5 @@
+event_id,title,date,venue,captioned,audio_described,relaxed,step_free,seating_notes,content_notes
+E001,Hamlet,2026-06-12,Main Theatre,True,False,False,True,Aisle seats available; front stalls available.,Loud sound effects and moments of darkness.
+E002,New Writing Night,2026-06-15,Studio,False,False,True,True,Flexible seating; informal setting.,Quiet performance style.
+E003,The Sound of the City,2026-06-20,Main Theatre,True,True,False,True,Front stalls and aisle seats available.,"Music, projected images, and amplified sound."
+E004,Afternoon Stories,2026-06-22,Community Room,False,True,True,True,Flexible chairs and companion seating available.,Gentle storytelling event.

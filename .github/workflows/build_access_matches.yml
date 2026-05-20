@@ -1,0 +1,31 @@
+name: Build Theatre Access Match Outputs
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build-access-matches:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Build access match outputs
+        run: python src/build_matches.py
+
+      - name: Commit outputs
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@github.com"
+          git add outputs/
+          git commit -m "Refresh theatre access match outputs" || echo "No changes"
+          git push

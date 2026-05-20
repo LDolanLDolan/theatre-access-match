@@ -1,0 +1,5 @@
+customer_id,preferred_contact,access_notes,seat_preference,sensory_preference,captioning_required,audio_description_required,step_free_required,relaxed_performance_preferred
+C001,email,Needs step-free access and prefers clear pre-visit information.,aisle,low-noise,True,False,True,True
+C002,phone,Prefers front stalls and audio-described performances.,front,standard,False,True,False,False
+C003,email,Likes relaxed performances and quieter studio spaces.,flexible,low-noise,False,False,True,True
+C004,text,Needs captions and step-free access.,aisle,standard,True,False,True,False
